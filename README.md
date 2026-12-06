@@ -1,2 +1,3 @@
 # Calculater
-Test repo
+This is just a test repo 
+web calculater interface 
